@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('TC_AB_003 - Edit existing address information', async ({ page }) => {
+test('TC_03 - Edit existing address information', async ({ page }) => {
 
   // Step 1: Go to website
   await page.goto('https://ecommerce-playground.lambdatest.io/');
