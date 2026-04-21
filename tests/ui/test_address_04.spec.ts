@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('TC_AB_004 - Delete existing address', async ({ page }) => {
+test('TC_04 - Delete existing address', async ({ page }) => {
 
   // Step 1: Go to Login Page
   await page.goto(
